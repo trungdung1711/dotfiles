@@ -1,0 +1,6 @@
+colors catppuccin 
+set hintfiltermode vimperator-reflow
+set hintnames numeric
+set smoothscroll true
+set searchengine google
+set searchurls.google https://www.google.com/search?q=%s

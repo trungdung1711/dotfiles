@@ -174,3 +174,10 @@ export EDITOR="nvim"
 eval "$(zoxide init zsh --cmd cd)"
 # starship
 eval "$(starship init zsh)"
+
+# bun completions
+[ -s "/home/zun/.bun/_bun" ] && source "/home/zun/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"

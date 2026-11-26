@@ -1,0 +1,19 @@
+[[mgr.prepend_keymap]]
+on   = "<C-s>"
+run  = 'shell "$SHELL" --block'
+desc = "Open shell in current directory"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "w" ]
+run  = "cd /home/zun/dev/"
+desc = "Go to /home/zun/dev"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "a" ]
+run  = "cd /home/zun/fpt_2026_09_23/"
+desc = "Go to /home/zun/fpt_2026_09_23/"
+
+[[mgr.append_keymap]]
+on   = "c"
+run  = [ "yank", "escape --visual --select" ]
+desc = "Yank and clear selection"
