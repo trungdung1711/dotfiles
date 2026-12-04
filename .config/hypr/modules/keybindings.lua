@@ -81,27 +81,114 @@ hl.bind("SHIFT + Print",
 hl.bind("CTRL + Print",
     hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
 
+
 -- toggle waybar
 local waybar_toggle = false
-hl.bind(mainMod .. " + SHIFT + B",function()
+hl.bind(mainMod .. " + SHIFT + B", function()
     if waybar_toggle then
         hl.dispatch(hl.dsp.exec_cmd('killall waybar'))
         waybar_toggle = false
+        hl.notification.create({
+            text = "waybar disabled",
+            timeout = 2000,
+            icon = "info"
+        })
     else
         hl.dispatch(hl.dsp.exec_cmd('waybar'))
         waybar_toggle = true
+        hl.notification.create({
+            text = "waybar enabled",
+            timeout = 2000,
+            icon = "ok"
+        })
     end
 end)
 
 -- toggle hyprsunset
 local hyprsunset_toggle = true
-hl.bind(mainMod .. " + SHIFT + Y",function()
+hl.bind(mainMod .. " + SHIFT + Y", function()
     if hyprsunset_toggle then
         hl.dispatch(hl.dsp.exec_cmd('killall hyprsunset'))
-       hyprsunset_toggle = false
+        hyprsunset_toggle = false
+        hl.notification.create({
+            text = "hyprsunset disabled",
+            timeout = 2000,
+            icon = "info"
+        })
     else
         hl.dispatch(hl.dsp.exec_cmd('hyprsunset'))
-       hyprsunset_toggle = true
+        hyprsunset_toggle = true
+        hl.notification.create({
+            text = "hyprsunset enabled",
+            timeout = 2000,
+            icon = "ok"
+        })
+    end
+end)
+
+-- toggle dunst
+local dunst_toggle = false
+hl.bind(mainMod .. " + SHIFT + D", function()
+    if dunst_toggle then
+        hl.dispatch(hl.dsp.exec_cmd('killall dunst'))
+        dunst_toggle = false
+        hl.notification.create({
+            text = "dunst disabled",
+            timeout = 2000,
+            icon = "info"
+        })
+    else
+        hl.dispatch(hl.dsp.exec_cmd('dunst'))
+        dunst_toggle = true
+        hl.notification.create({
+            text = "dunst enabled",
+            timeout = 2000,
+            icon = "ok"
+        })
+    end
+end)
+
+-- toggle hypridle
+local hypridle_toggle = false
+hl.bind(mainMod .. " + SHIFT + I", function()
+    if hypridle_toggle then
+        hl.dispatch(hl.dsp.exec_cmd('killall hypridle'))
+        hypridle_toggle = false
+        hl.notification.create({
+            text = "hypridle disabled",
+            timeout = 2000,
+            icon = "info"
+        })
+    else
+        hl.dispatch(hl.dsp.exec_cmd('hypridle'))
+        hypridle_toggle = true
+        hl.notification.create({
+            text = "hypridle enabled",
+            timeout = 2000,
+            icon = "ok"
+        })
+    end
+end)
+
+-- toggle fcitx5
+local fcitx5_toggle = false
+hl.bind(mainMod .. " + SHIFT + F", function()
+    if fcitx5_toggle then
+        hl.dispatch(hl.dsp.exec_cmd('killall fcitx5'))
+        fcitx5_toggle = false
+        hl.notification.create({
+            text = "fcitx5 disabled",
+            timeout = 2000,
+            icon = "info"
+        })
+    else
+        hl.dispatch(hl.dsp.exec_cmd('fcitx5 -rd'))
+        fcitx5_toggle = true
+        hl.notification.create({
+            text = "fcitx5 enabled",
+            timeout = 2000,
+            icon = "ok"
+        })
     end
 end)
 
