@@ -142,10 +142,10 @@ hl.bind(mainMod .. " + D",
 -- hl.bind("SUPER", "I", hl.dsp.layout("inhibit_scroll toggle"))
 
 -- Key bindings for Scrolling
-hl.bind(mainMod .. " + H", hl.dsp.layout("focus l"))
-hl.bind(mainMod .. " + L", hl.dsp.layout("focus r"))
-hl.bind(mainMod .. " + CTRL + H", hl.dsp.layout("swapcol l"))
-hl.bind(mainMod .. " + CTRL + L", hl.dsp.layout("swapcol r"))
+hl.bind(mainMod .. " + H", hl.dsp.layout("focus r"))
+hl.bind(mainMod .. " + L", hl.dsp.layout("focus l"))
+hl.bind(mainMod .. " + CTRL + H", hl.dsp.layout("swapcol r"))
+hl.bind(mainMod .. " + CTRL + L", hl.dsp.layout("swapcol l"))
 -- hl.bind(mainMod .. " + CTRL + J", hl.dsp.layout("consume_or_expel next"))
 -- hl.bind(mainMod .. " + CTRL + K", hl.dsp.layout("consume_or_expel prev"))
 hl.bind(mainMod .. " + COMMA", hl.dsp.layout("move -col"))

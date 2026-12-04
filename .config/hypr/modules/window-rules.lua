@@ -46,3 +46,29 @@ hl.window_rule({
     move  = "20 monitor_h-120",
     float = true,
 })
+
+-- Firefox -> workspace 1 
+hl.window_rule({
+    name = "firefox-workspace",
+    match = {
+        class = "^(firefox)$",
+    },
+    workspace = "1",
+})
+
+hl.window_rule({
+    name = "kitty-workspace",
+    match = {
+        class = "^(kitty)$",
+    },
+    workspace = "special:magic",
+})
+
+
+hl.window_rule({
+    name = "code",
+    match = {
+        class = "^(com.microsoft.VSCode)$",
+    },
+    workspace = "3",
+})

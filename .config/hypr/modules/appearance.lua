@@ -7,8 +7,8 @@ colors = require("modules/theme")
 
 hl.config({
     general = {
-        gaps_in  = 2,
-        gaps_out = 2,
+        gaps_in  = 0,
+        gaps_out = 0,
 
         border_size = 2,
 
@@ -27,7 +27,7 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 10,
+        rounding       = 5,
         rounding_power = 2,
 
         -- Change transparency of focused and unfocused windows
@@ -35,14 +35,14 @@ hl.config({
         inactive_opacity = 1.0,
 
         shadow = {
-            enabled      = true,
+            enabled      = false,
             range        = 4,
             render_power = 3,
             color        = 0xee1a1a1a,
         },
 
         blur = {
-            enabled   = true,
+            enabled   = false,
             size      = 3,
             passes    = 1,
             vibrancy  = 0.1696,
@@ -60,7 +60,7 @@ hl.config({
         fullscreen_on_one_column = true, 
         column_width = 0.8,              
         focus_fit_method = 1,            
-        follow_focus = 1,                
+        follow_focus = 0,                
         follow_min_visible = 0.4,        
         explicit_column_widths = "0.3, 0.6, 0.8, 1.0",
         wrap_focus = true,

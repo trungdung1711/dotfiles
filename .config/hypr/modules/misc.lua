@@ -8,6 +8,10 @@ hl.config({
         force_default_wallpaper = 0,    -- Set to 0 or 1 to disable the anime mascot wallpapers
         disable_hyprland_logo   = true, -- If true disables the random hyprland logo / anime girl background. :(
         background_color = colors.base,
-        vrr = 1
+        vrr = 1,
+        disable_splash_rendering = true,
+        animate_manual_resizes = false,
+        animate_mouse_windowdragging = false,
+        enable_swallow = false,
     },
 })

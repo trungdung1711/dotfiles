@@ -36,14 +36,14 @@ window#waybar {
     border-width: 0px;
     border-color: alpha(#cba6f7, 0.8);
     border-style: solid;
-    min-height: 5px;
+    /* min-height: 5px; */
 }
 
 tooltip {
     background-color: @mantle;
-    border: 1px solid @surface0;
-    border-radius: 8px;
-    padding: 6px 10px;
+    /* border: 1px solid @surface0; */
+    /* border-radius: 8px; */
+    /* padding: 6px 10px; */
 }
 
 tooltip label {
@@ -52,13 +52,13 @@ tooltip label {
 
 menu {
     background-color: @mantle;
-    border: 1px solid @surface0;
-    border-radius: 8px;
+    /* border: 1px solid @surface0; */
+    /* border-radius: 8px; */
     padding: 0px;
 }
 
 menu menuitem {
-    padding: 6px 10px;
+    /* padding: 6px 10px; */
     border-radius: 6px;
     color: @subtext1;
 }
@@ -77,8 +77,8 @@ menu menuitem:hover {
 #memory,
 #tray {
     color: @text;
-    padding: 4px 12px;
-    margin: 4px 3px;
+    /* padding: 4px 12px; */
+    /* margin: 4px 3px; */
     border-radius: 10px;
 }
 
@@ -88,12 +88,12 @@ menu menuitem:hover {
 }
 
 #workspaces button {
-    padding: 5px 10px;
-    margin: 3px;
+    padding: 1px 6px;
+    /* margin: 3px; */
     border-radius: 100%;
     color: @subtext1;
-    font-size: 20px;
-    transition: all 0.2s ease-in-out;
+    /* font-size: 20px; */
+    /* transition: all 0.2s ease-in-out; */
 }
 
 #workspaces button.empty {
@@ -114,15 +114,15 @@ menu menuitem:hover {
 
 #clock {
     color: @text;
-    padding: 0px 5px 0px 0px;
+    /* padding: 0px 5px 0px 0px; */
 }
 
 /* ---------- pulseaudio ---------- */
 
 #pulseaudio {
     color: @text;
-    margin: 0px;
-    padding: 0px;
+    /* margin: 0px; */
+    /* padding: 0px; */
 }
 
 #pulseaudio.muted {
@@ -133,8 +133,8 @@ menu menuitem:hover {
 
 #battery {
     color: @text;
-    margin: 0px;
-    padding: 0px 0px 0px 0px;
+    /* margin: 0px; */
+    /* padding: 0px 0px 0px 0px; */
 }
 
 #battery.charging {
