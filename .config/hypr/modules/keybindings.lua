@@ -69,7 +69,7 @@ hl.bind(mainMod .. " + X",
 -- hl.bind(mainMod .. " + period",
     -- hl.dsp.exec_cmd("~/.config/rofi/launchers/type-4/emoji.sh"))
 hl.bind(mainMod .. " + SHIFT + L",
-    hl.dsp.exec_cmd("hyprlock"))
+    hl.dsp.exec_cmd("systemctl suspend"))
 hl.bind(mainMod .. " + SHIFT + O",
     hl.dsp.exec_cmd('grim -g "$(slurp)" - | tesseract -l eng - - | wl-copy'))
 -- hl.bind(mainMod .. " + SHIFT + C",
@@ -105,7 +105,7 @@ hl.bind(mainMod .. " + SHIFT + B", function()
 end)
 
 -- toggle hyprsunset
-local hyprsunset_toggle = true
+local hyprsunset_toggle = false 
 hl.bind(mainMod .. " + SHIFT + Y", function()
     if hyprsunset_toggle then
         hl.dispatch(hl.dsp.exec_cmd('killall hyprsunset'))
@@ -127,26 +127,26 @@ hl.bind(mainMod .. " + SHIFT + Y", function()
 end)
 
 -- toggle dunst
-local dunst_toggle = false
-hl.bind(mainMod .. " + SHIFT + D", function()
-    if dunst_toggle then
-        hl.dispatch(hl.dsp.exec_cmd('killall dunst'))
-        dunst_toggle = false
-        hl.notification.create({
-            text = "dunst disabled",
-            timeout = 2000,
-            icon = "info"
-        })
-    else
-        hl.dispatch(hl.dsp.exec_cmd('dunst'))
-        dunst_toggle = true
-        hl.notification.create({
-            text = "dunst enabled",
-            timeout = 2000,
-            icon = "ok"
-        })
-    end
-end)
+-- local dunst_toggle = false
+-- hl.bind(mainMod .. " + SHIFT + D", function()
+--     if dunst_toggle then
+--         hl.dispatch(hl.dsp.exec_cmd('killall dunst'))
+--         dunst_toggle = false
+--         hl.notification.create({
+--             text = "dunst disabled",
+--             timeout = 2000,
+--             icon = "info"
+--         })
+--     else
+--         hl.dispatch(hl.dsp.exec_cmd('dunst'))
+--         dunst_toggle = true
+--         hl.notification.create({
+--             text = "dunst enabled",
+--             timeout = 2000,
+--             icon = "ok"
+--         })
+--     end
+-- end)
 
 -- toggle hypridle
 local hypridle_toggle = false
@@ -196,7 +196,7 @@ hl.bind(mainMod .. " + W",
   hl.dsp.exec_cmd('kitty -e hyprmon'))
 
 hl.bind(mainMod .. " + Z",
-  hl.dsp.exec_cmd('kitty -e bluetuith'))
+  hl.dsp.exec_cmd('kitty -e bluetui'))
 
 hl.bind(mainMod .. " + N",
   hl.dsp.exec_cmd('kitty -e nmtui'))

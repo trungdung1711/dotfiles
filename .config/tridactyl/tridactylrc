@@ -1,13 +1,31 @@
 set hintfiltermode vimperator-reflow
+set hintchars 5432167890
 set hintnames numeric
 set smoothscroll true
 set searchengine duckduckgo 
+set homepages ["https://noai.duckduckgo.com/"]
 
 autocmd TabEnter .* unfocus
+
+bind k scrollline -8
+bind j scrollline +8 
+bind J tabnext
+bind K tabprev
+bind d tabclose
+bind D undo
+bind yy clipboard yank
 
 bind gc buffer chatgpt.com
 bind gy buffer youtube.com
 bind gn buffer app.notion.com
+bind gh home
+
+bind c tabopen chatgpt.com
+bind e tabopen youtube.com
+
+alias ki tabclose --match
 
 :colourscheme --url https://raw.githubusercontent.com/devnullvoid/tridactyl/main/themes/catppuccin-mocha.css catppuccin-mocha
 :colourscheme --url https://raw.githubusercontent.com/devnullvoid/tridactyl/main/themes/catppuccin-mocha-legacy.css catppuccin-mocha-legacy
+:colourscheme --url https://raw.githubusercontent.com/devnullvoid/tridactyl/main/themes/catppuccin-mocha-mauve.css catppuccin-mocha-mauve
+:colourscheme --url https://raw.githubusercontent.com/devnullvoid/tridactyl/main/themes/catppuccin-mocha-pink.css catppuccin-mocha-pink
